@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Замініть blackwood.example на адресу сайту після запуску
+Sitemap: https://blackwood.example/sitemap.xml

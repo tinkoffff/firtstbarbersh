@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сторінку не знайдено — BlackWood</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0E0C0B">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Golos+Text:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+</head>
+<body>
+
+  <a class="skip" href="#main">Перейти до вмісту</a>
+
+  <!-- Шапка і футер дублюються на кожній сторінці. Змінюючи їх, правте всі HTML-файли. -->
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="BlackWood, на головну">BLACKWOOD</a>
+      <nav class="nav" aria-label="Головна навігація">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="posluhy.html">Послуги</a></li>
+          <li><a class="nav__link" href="maistry.html">Майстри</a></li>
+          <li><a class="nav__link" href="index.html#roboty">Роботи</a></li>
+          <li><a class="nav__link" href="kontakty.html">Контакти</a></li>
+        </ul>
+      </nav>
+      <div class="site-header__actions">
+        <a class="site-header__phone mono" href="kontakty.html" data-bind-href="phone"><span data-bind="phone">[ТЕЛЕФОН]</span></a>
+        <button class="btn btn--primary btn--sm" type="button" data-open-booking data-cta="header">Записатися</button>
+        <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Меню"><span class="burger__bar"></span><span class="burger__bar"></span></button>
+      </div>
+    </div>
+    <div class="menu" id="menu" aria-hidden="true">
+      <div class="container menu__inner">
+        <nav aria-label="Мобільна навігація">
+          <ul class="menu__list">
+            <li><a class="menu__link" href="posluhy.html">Послуги</a></li>
+            <li><a class="menu__link" href="maistry.html">Майстри</a></li>
+            <li><a class="menu__link" href="index.html#roboty">Роботи</a></li>
+            <li><a class="menu__link" href="kontakty.html">Контакти</a></li>
+          </ul>
+        </nav>
+        <div class="menu__foot">
+          <a class="menu__phone mono" href="kontakty.html" data-bind-href="phone" data-channel="phone"><span data-bind="phone">[ТЕЛЕФОН]</span></a>
+          <div class="menu__messengers">
+            <a href="kontakty.html" data-bind-href="telegram" data-channel="telegram">Telegram</a>
+            <a href="kontakty.html" data-bind-href="viber" data-channel="viber">Viber</a>
+            <a href="kontakty.html" data-bind-href="instagram" data-channel="instagram">Instagram</a>
+          </div>
+          <button class="btn btn--primary" type="button" data-open-booking data-cta="menu">Записатися</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="notfound container">
+      <p class="notfound__code" aria-hidden="true">404</p>
+      <h1>Сторінку не знайдено</h1>
+      <p class="notfound__text">Такої сторінки немає або її перенесли. Перейдіть на головну або запишіться напряму.</p>
+      <div class="hero__actions">
+        <a class="btn btn--secondary" href="index.html">На головну</a>
+        <button class="btn btn--primary" type="button" data-open-booking data-cta="404">Записатися <span class="btn__arrow" aria-hidden="true">→</span></button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Футер (дублюється на всіх сторінках) -->
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div>
+        <a class="logo logo--footer" href="index.html">BLACKWOOD</a>
+        <p class="mono">Барбершоп · <span data-bind="city">Івано-Франківськ</span></p>
+      </div>
+      <nav aria-label="Навігація у футері">
+        <p class="site-footer__col-title mono">Навігація</p>
+        <ul class="site-footer__list">
+          <li><a href="posluhy.html">Послуги</a></li>
+          <li><a href="maistry.html">Майстри</a></li>
+          <li><a href="index.html#roboty">Роботи</a></li>
+          <li><a href="kontakty.html">Контакти</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="site-footer__col-title mono">Контакти</p>
+        <ul class="site-footer__list">
+          <li><a href="kontakty.html" data-bind-href="phone"><span data-bind="phone">[ТЕЛЕФОН]</span></a></li>
+          <li><span data-bind="address">[АДРЕСА]</span></li>
+          <li><a href="kontakty.html#hours" data-status>Години уточнюються</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-footer__col-title mono">Месенджери</p>
+        <ul class="site-footer__list">
+          <li><a href="kontakty.html" data-bind-href="telegram">Telegram</a></li>
+          <li><a href="kontakty.html" data-bind-href="viber">Viber</a></li>
+          <li><a href="kontakty.html" data-bind-href="instagramProfile">Instagram <span data-bind="instagram">[@INSTAGRAM]</span></a></li>
+        </ul>
+      </div>
+      <p class="site-footer__legal mono">© <span data-year>[РІК]</span> BlackWood</p>
+    </div>
+  </footer>
+
+  <!-- Панель запису -->
+  <dialog class="booking" id="booking" aria-labelledby="booking-title">
+    <div class="booking__inner">
+      <div class="booking__head">
+        <h2 class="booking__title" id="booking-title">Запис у BlackWood</h2>
+        <button class="icon-btn" type="button" data-close-booking aria-label="Закрити">×</button>
+      </div>
+      <p class="booking__context mono" id="booking-context" hidden></p>
+      <div class="booking__message-box">
+        <p class="booking__label mono">Текст для повідомлення</p>
+        <p class="booking__message" id="booking-message"></p>
+        <div class="booking__copy-row">
+          <button class="btn btn--secondary btn--sm" type="button" id="booking-copy">Скопіювати</button>
+          <span class="booking__copy-status mono" id="booking-copy-status" role="status"></span>
+        </div>
+      </div>
+      <p class="booking__label mono">Канали запису</p>
+      <ul class="channels">
+        <li><a class="channel" href="kontakty.html" data-bind-href="phone" data-channel="phone"><span class="channel__inner"><span class="channel__label">Подзвонити</span><span class="channel__value mono" data-bind="phone">[ТЕЛЕФОН]</span></span></a></li>
+        <li><a class="channel" href="kontakty.html" data-bind-href="telegram" data-channel="telegram"><span class="channel__inner"><span class="channel__label">Telegram</span><span class="channel__value mono" data-bind="telegram">[@TELEGRAM]</span></span></a></li>
+        <li><a class="channel" href="kontakty.html" data-bind-href="viber" data-channel="viber"><span class="channel__inner"><span class="channel__label">Viber</span><span class="channel__value mono" data-bind="phone">[ТЕЛЕФОН]</span></span></a></li>
+        <li><a class="channel" href="kontakty.html" data-bind-href="instagram" data-channel="instagram"><span class="channel__inner"><span class="channel__label">Instagram Direct</span><span class="channel__value mono" data-bind="instagram">[@INSTAGRAM]</span></span></a></li>
+      </ul>
+      <p class="booking__status mono" data-status>Години уточнюються</p>
+    </div>
+  </dialog>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Перегляд робіт">
+    <div class="lightbox__frame">
+      <button class="lightbox__btn lightbox__close" type="button" data-lb-close aria-label="Закрити">×</button>
+      <button class="lightbox__btn lightbox__prev" type="button" data-lb-prev aria-label="Попереднє фото">←</button>
+      <img class="lightbox__img" id="lightbox-img" alt="">
+      <button class="lightbox__btn lightbox__next" type="button" data-lb-next aria-label="Наступне фото">→</button>
+      <p class="lightbox__count mono" id="lightbox-count"></p>
+    </div>
+  </dialog>
+
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/bind.js" defer></script>
+  <script src="assets/js/nav.js" defer></script>
+  <script src="assets/js/booking.js" defer></script>
+  <script src="assets/js/gallery.js" defer></script>
+</body>
+</html>

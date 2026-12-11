@@ -1,0 +1,58 @@
+/* ==========================================================
+   BlackWood — дизайн-система: токени
+   Усі кольори, шрифти, відступи беруться звідси.
+   ========================================================== */
+:root {
+  /* Кольори */
+  --c-black: #0E0C0B;          /* основний фон */
+  --c-graphite: #1C1A18;       /* альтернативні секції, панелі */
+  --c-walnut: #2E211A;         /* темний горіх: акцентні блоки */
+  --c-brown: #5A3F2E;          /* лінії, неактивні стани */
+  --c-bronze: #A87B52;         /* акцент: CTA, ціни, номери секцій */
+  --c-bronze-hover: #BF8F63;   /* hover для акценту */
+  --c-bone: #E8E0D4;           /* основний текст на темному */
+  --c-muted: #9C9389;          /* другорядний текст (від 14px) */
+  --c-line: rgba(168, 123, 82, .22); /* тонкі лінії */
+  --c-ph-bg: rgba(168, 123, 82, .12); /* фон заповнювачів */
+
+  /* Легка текстура дерева (SVG-шум, розтягнутий по горизонталі). Дуже низька непрозорість. */
+  --tex-wood: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='640'%3E%3Cfilter id='w' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.005 0.12' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.66 0 0 0 0 0.48 0 0 0 0 0.32 0.16 0 0 0 -0.03'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E");
+  --tex-size: 640px 640px;
+
+  /* Шрифти */
+  --f-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --f-text: 'Golos Text', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --f-mono: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
+
+  /* Розміри шрифтів */
+  --fs-h1: clamp(3rem, 8vw, 7.5rem);
+  --fs-h2: clamp(2.25rem, 5vw, 4.5rem);
+  --fs-h3: clamp(1.375rem, 2vw, 1.75rem);
+  --fs-body: 1.0625rem;
+  --fs-small: .8125rem;
+
+  /* Простір */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+  --s-9: 96px;
+  --s-10: 128px;
+  --s-11: 160px;
+  --sec-y: clamp(96px, 12vw, 160px);
+  --container: 1320px;
+  --gutter: clamp(20px, 5vw, 64px);
+
+  /* Шапка */
+  --header-h: 88px;
+  --header-h-scrolled: 64px;
+
+  /* Рух */
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --dur-fast: 200ms;
+  --dur: 400ms;
+}

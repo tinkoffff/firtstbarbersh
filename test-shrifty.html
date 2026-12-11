@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlackWood — тест шрифтів</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Golos+Text:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  body {
+    margin: 0;
+    padding: 40px clamp(20px, 5vw, 64px);
+    background: #0E0C0B;
+    color: #E8E0D4;
+    font-family: 'Golos Text', sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  h2 {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    color: #A87B52;
+    margin: 56px 0 16px;
+    border-bottom: 1px solid rgba(168,123,82,.22);
+    padding-bottom: 8px;
+  }
+  .display {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: clamp(3rem, 8vw, 7.5rem);
+    letter-spacing: -0.01em;
+    line-height: 1;
+    margin: 0;
+  }
+  .display-m {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: clamp(2.25rem, 5vw, 4.5rem);
+    letter-spacing: -0.01em;
+    line-height: 1;
+    margin: 0;
+  }
+  .letters {
+    font-size: 28px;
+    letter-spacing: .04em;
+    margin: 0;
+  }
+  .mono {
+    font-family: 'IBM Plex Mono', monospace;
+  }
+  .price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid rgba(168,123,82,.22);
+  }
+  .price-row .name {
+    font-family: 'Golos Text', sans-serif;
+    font-weight: 500;
+    font-size: 1.25rem;
+  }
+  .price-row .meta {
+    color: #9C9389;
+    font-size: 13px;
+  }
+  .price-row .price {
+    color: #A87B52;
+  }
+</style>
+</head>
+<body>
+
+  <p class="mono" style="font-size:13px; color:#9C9389; margin:0;">ТЕСТ ШРИФТІВ · перевірка літер і, ї, є, ґ</p>
+
+  <h2>1. Cormorant Garamond (H1, H2)</h2>
+  <p class="display">Точність. Дерево. Тиша.</p>
+  <p class="display-m" style="margin-top:24px;">Ремесло, а не поспіх.</p>
+  <p class="display-m" style="margin-top:24px;">Іі Її Єє Ґґ Ії Єє Ґґ</p>
+
+  <h2>2. Golos Text (основний текст, кнопки)</h2>
+  <p class="letters">Іі Її Єє Ґґ</p>
+  <p style="max-width:640px; margin-top:16px;">У BlackWood працюють так, як столярі роблять меблі: повільно там, де важлива деталь, і без зайвого там, де її немає. Ми не продаємо образ. Ми стрижемо точно, у тиші, з увагою до кожної деталі. <span style="color:#9C9389">Їжак, єнот, ґудзик, ідея.</span></p>
+  <p style="margin-top:24px;">
+    <a href="#" onclick="return false;" style="display:inline-block; background:#A87B52; color:#0E0C0B; padding:0 28px; height:52px; line-height:52px; font-weight:500; text-transform:uppercase; letter-spacing:.06em;">Записатися →</a>
+  </p>
+
+  <h2>3. IBM Plex Mono (ціни, години, мітки)</h2>
+  <p class="letters mono" style="font-size:18px;">ІВАНО-ФРАНКІВСЬК · Ї Є Ґ І</p>
+  <div style="max-width:720px; margin-top:24px;">
+    <div class="price-row">
+      <div>
+        <div class="name">Чоловіча стрижка</div>
+        <div class="meta mono">Ієрархія · 45 хв</div>
+      </div>
+      <div class="price mono">[XXX] ₴</div>
+    </div>
+    <div class="price-row">
+      <div>
+        <div class="name">Оформлення бороди</div>
+        <div class="meta mono">Їхній ґрунт і єдність · 30 хв</div>
+      </div>
+      <div class="price mono">[XXX] ₴</div>
+    </div>
+  </div>
+
+  <h2>4. Кольори (тест контрасту)</h2>
+  <p style="color:#9C9389; font-size:14px;">Другорядний текст від 14px (#9C9389 на #0E0C0B).</p>
+
+</body>
+</html>

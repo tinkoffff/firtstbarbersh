@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Послуги та ціни — BlackWood, барбершоп в Івано-Франківську</title>
+  <meta name="description" content="Послуги та ціни в BlackWood: чоловіча стрижка, оформлення бороди, комплекс. Запис дзвінком або в месенджерах.">
+  <link rel="canonical" href="https://blackwood.example/posluhy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BlackWood">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:title" content="Послуги та ціни — BlackWood">
+  <meta property="og:description" content="Чоловіча стрижка, оформлення бороди, комплекс у BlackWood, Івано-Франківськ.">
+  <meta property="og:url" content="https://blackwood.example/posluhy.html">
+  <meta property="og:image" content="https://blackwood.example/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Послуги та ціни — BlackWood">
+  <meta name="twitter:description" content="Чоловіча стрижка, оформлення бороди, комплекс у BlackWood, Івано-Франківськ.">
+  <meta name="twitter:image" content="https://blackwood.example/assets/img/og-image.jpg">
+  <meta name="theme-color" content="#0E0C0B">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Golos+Text:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+</head>
+<body>
+
+  <a class="skip" href="#main">Перейти до вмісту</a>
+
+  <!-- Шапка і футер дублюються на кожній сторінці. Змінюючи їх, правте всі HTML-файли. -->
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="BlackWood, на головну">BLACKWOOD</a>
+      <nav class="nav" aria-label="Головна навігація">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="posluhy.html">Послуги</a></li>
+          <li><a class="nav__link" href="maistry.html">Майстри</a></li>
+          <li><a class="nav__link" href="index.html#roboty">Роботи</a></li>
+          <li><a class="nav__link" href="kontakty.html">Контакти</a></li>
+        </ul>
+      </nav>
+      <div class="site-header__actions">
+        <a class="site-header__phone mono" href="kontakty.html" data-bind-href="phone"><span data-bind="phone">[ТЕЛЕФОН]</span></a>
+        <button class="btn btn--primary btn--sm" type="button" data-open-booking data-cta="header">Записатися</button>
+        <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Меню"><span class="burger__bar"></span><span class="burger__bar"></span></button>
+      </div>
+    </div>
+    <div class="menu" id="menu" aria-hidden="true">
+      <div class="container menu__inner">
+        <nav aria-label="Мобільна навігація">
+          <ul class="menu__list">
+            <li><a class="menu__link" href="posluhy.html">Послуги</a></li>
+            <li><a class="menu__link" href="maistry.html">Майстри</a></li>
+            <li><a class="menu__link" href="index.html#roboty">Роботи</a></li>
+            <li><a class="menu__link" href="kontakty.html">Контакти</a></li>
+          </ul>
+        </nav>
+        <div class="menu__foot">
+          <a class="menu__phone mono" href="kontakty.html" data-bind-href="phone" data-channel="phone"><span data-bind="phone">[ТЕЛЕФОН]</span></a>
+          <div class="menu__messengers">
+            <a href="kontakty.html" data-bind-href="telegram" data-channel="telegram">Telegram</a>
+            <a href="kontakty.html" data-bind-href="viber" data-channel="viber">Viber</a>
+            <a href="kontakty.html" data-bind-href="instagram" data-channel="instagram">Instagram</a>
+          </div>
+          <button class="btn btn--primary" type="button" data-open-booking data-cta="menu">Записатися</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <section class="page-hero" data-sticky-start aria-labelledby="page-title">
+      <div class="container">
+        <p class="eyebrow"><span class="num">01</span> Прейскурант</p>
+        <h1 class="page-hero__title" id="page-title">Послуги та ціни</h1>
+        <p class="page-hero__note">Ціни вказано за один візит. Остаточна вартість залежить від довжини волосся та складності роботи. Майстер назве її до початку.</p>
+      </div>
+    </section>
+
+    <!-- Прайс рендериться з config.js, згрупований за категоріями -->
+    <section class="section" aria-label="Прейскурант за категоріями">
+      <div class="container" data-render="services-page"></div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--alt" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow"><span class="num">02</span> Питання</p>
+          <h2 id="faq-title">Питання і відповіді</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Скільки триває візит?</summary>
+            <p class="faq__answer">Стрижка триває близько години, комплекс зі стрижкою і бородою до півтори години. Точний час вказано біля кожної послуги.</p>
+          </details>
+          <details>
+            <summary>Що робити, якщо я запізнююсь?</summary>
+            <p class="faq__answer">Якщо ви запізнюєтеся до 10 хвилин, ми проведемо повний візит. Якщо більше, можливо, доведеться скоротити послугу або перенести запис. Краще передзвоніть.</p>
+          </details>
+          <details>
+            <summary>Як скасувати або перенести запис?</summary>
+            <p class="faq__answer">Повідомте нам не пізніше ніж за 3 години до візиту дзвінком або в месенджері. Ми підберемо інший час.</p>
+          </details>
+          <details>
+            <summary>Як можна оплатити?</summary>
+            <p class="faq__answer">Готівкою або карткою після візиту.</p>
+          </details>
+          <details>
+            <summary>Чи потрібно записуватися заздалегідь?</summary>
+            <p class="faq__answer">Так, рекомендуємо. Запис дзвінком або в месенджері займає хвилину. Вільні вікна в день візиту бувають, але не завжди.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA внизу -->
+    <section class="section" aria-label="Запис">
+      <div class="container cta-band">
+        <p class="cta-band__title">Оберіть послугу і запишіться.</p>
+        <button class="btn btn--primary" type="button" data-open-booking data-cta="services-bottom">Записатися <span class="btn__arrow" aria-hidden="true">→</span></button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Футер (дублюється на всіх сторінках) -->
+  <footer class="site-footer" data-sticky-hide>
+    <div class="container site-footer__grid">
+      <div>
+        <a class="logo logo--footer" href="index.html">BLACKWOOD</a>
+        <p class="mono">Барбершоп · <span data-bind="city">Івано-Франківськ</span></p>
+      </div>
+      <nav aria-label="Навігація у футері">
+        <p class="site-footer__col-title mono">Навігація</p>
+        <ul class="site-footer__list">
+          <li><a href="posluhy.html">Послуги</a></li>
+          <li><a href="maistry.html">Майстри</a></li>
+          <li><a href="index.html#roboty">Роботи</a></li>
+          <li><a href="kontakty.html">Контакти</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="site-footer__col-title mono">Контакти</p>
+        <ul class="site-footer__list">
+          <li><a href="kontakty.html" data-bind-href="phone"><span data-bind="phone">[ТЕЛЕФОН]</span></a></li>
+          <li><span data-bind="address">[АДРЕСА]</span></li>
+          <li><a href="kontakty.html#hours" data-status>Години уточнюються</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-footer__col-title mono">Месенджери</p>
+        <ul class="site-footer__list">
+          <li><a href="kontakty.html" data-bind-href="telegram">Telegram</a></li>
+          <li><a href="kontakty.html" data-bind-href="viber">Viber</a></li>
+          <li><a href="kontakty.html" data-bind-href="instagramProfile">Instagram <span data-bind="instagram">[@INSTAGRAM]</span></a></li>
+        </ul>
+      </div>
+      <p class="site-footer__legal mono">© <span data-year>[РІК]</span> BlackWood</p>
+    </div>
+  </footer>
+
+  <!-- Липка панель (лише мобільна) -->
+  <div class="sticky-bar" id="sticky-bar" aria-hidden="true">
+    <a class="sticky-bar__btn" href="kontakty.html" data-bind-href="phone" data-channel="phone" data-cta="sticky-mobile">Подзвонити</a>
+    <button class="sticky-bar__btn sticky-bar__btn--primary" type="button" data-open-booking data-cta="sticky-mobile">Записатися</button>
+  </div>
+
+  <!-- Панель запису -->
+  <dialog class="booking" id="booking" aria-labelledby="booking-title">
+    <div class="booking__inner">
+      <div class="booking__head">
+        <h2 class="booking__title" id="booking-title">Запис у BlackWood</h2>
+        <button class="icon-btn" type="button" data-close-booking aria-label="Закрити">×</button>
+      </div>
+      <p class="booking__context mono" id="booking-context" hidden></p>
+      <div class="booking__message-box">
+        <p class="booking__label mono">Текст для повідомлення</p>
+        <p class="booking__message" id="booking-message"></p>
+        <div class="booking__copy-row">
+          <button class="btn btn--secondary btn--sm" type="button" id="booking-copy">Скопіювати</button>
+          <span class="booking__copy-status mono" id="booking-copy-status" role="status"></span>
+        </div>
+      </div>
+      <p class="booking__label mono">Канали запису</p>
+      <ul class="channels">
+        <li><a class="channel" href="kontakty.html" data-bind-href="phone" data-channel="phone"><span class="channel__inner"><span class="channel__label">Подзвонити</span><span class="channel__value mono" data-bind="phone">[ТЕЛЕФОН]</span></span></a></li>
+        <li><a class="channel" href="kontakty.html" data-bind-href="telegram" data-channel="telegram"><span class="channel__inner"><span class="channel__label">Telegram</span><span class="channel__value mono" data-bind="telegram">[@TELEGRAM]</span></span></a></li>
+        <li><a class="channel" href="kontakty.html" data-bind-href="viber" data-channel="viber"><span class="channel__inner"><span class="channel__label">Viber</span><span class="channel__value mono" data-bind="phone">[ТЕЛЕФОН]</span></span></a></li>
+        <li><a class="channel" href="kontakty.html" data-bind-href="instagram" data-channel="instagram"><span class="channel__inner"><span class="channel__label">Instagram Direct</span><span class="channel__value mono" data-bind="instagram">[@INSTAGRAM]</span></span></a></li>
+      </ul>
+      <p class="booking__status mono" data-status>Години уточнюються</p>
+    </div>
+  </dialog>
+
+  <!-- Лайтбокс робіт -->
+  <dialog class="lightbox" id="lightbox" aria-label="Перегляд робіт">
+    <div class="lightbox__frame">
+      <button class="lightbox__btn lightbox__close" type="button" data-lb-close aria-label="Закрити">×</button>
+      <button class="lightbox__btn lightbox__prev" type="button" data-lb-prev aria-label="Попереднє фото">←</button>
+      <img class="lightbox__img" id="lightbox-img" alt="">
+      <button class="lightbox__btn lightbox__next" type="button" data-lb-next aria-label="Наступне фото">→</button>
+      <p class="lightbox__count mono" id="lightbox-count"></p>
+    </div>
+  </dialog>
+
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/bind.js" defer></script>
+  <script src="assets/js/nav.js" defer></script>
+  <script src="assets/js/booking.js" defer></script>
+  <script src="assets/js/gallery.js" defer></script>
+</body>
+</html>
